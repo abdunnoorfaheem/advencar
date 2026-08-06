@@ -1,27 +1,106 @@
 /*all common css start  */
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    outline: 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 0;
 }
 
-ul,ol{
-    list-style-type: none;
+ul,
+ol {
+  list-style-type: none;
 }
-a{
-    text-decoration: none;
-}
-
-h1, h2, h3, h4, h5, h6, p{
-    margin: 0;
-    padding: 0;
-    line-height: 0.8;
+a {
+  text-decoration: none;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* font-family: "Poppins", sans-serif; */
+/* font-family: "Bebas Neue", sans-serif; */
 
 /*all common css end  */
 
 /* header section style start */
 
+#topHeaderPart {
+  padding: 20px 0;
+  background: #f2f1f0;
+  border-bottom: 1px solid #909090;
+}
+
+.headerTopFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.headerTopFlexLeft {
+  display: flex;
+  gap: 32px;
+}
+.headerTopFlexLeft h4 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #313131;
+  font-family: "Poppins", sans-serif;
+}
+.headerTopFlexLeft h4 i {
+  margin-right: 16px;
+  color: #f5993c;
+}
+
+.headerTopFlexRight i {
+  margin-left: 32px;
+}
+#headerPart{
+     background: #f2f1f0;
+}
+
+.headerFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+.menu {
+  display: flex;
+  gap: 56px;
+}
+.menu li a {
+  color: #313131;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+}
+.headerBtn a {
+  color: #f5993c;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  padding: 17px 40px;
+
+  border-radius: 32px;
+  transition: .5s;
+  margin-left: 5px;
+  text-decoration: underline;
+}
+.headerBtn a:hover {
+  color: #fff;
+  background: #f5993c;
+  text-decoration: none;
+}
 /* header section style end */
